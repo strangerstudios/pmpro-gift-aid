@@ -272,10 +272,10 @@ function pmproga_pmpro_email_filter( $email ) {
 	$order = new MemberOrder( $order_id );
 
 	// Set the gift aid value.
-	$gift_aid = __( 'Gift Aid: No', 'pmpro-gift-aid' );
+	$gift_aid = esc_html__( 'Gift Aid: No', 'pmpro-gift-aid' );
 	// The order note is always saved in English, so compare against the untranslated string.
 	if ( isset( $order->notes ) && strpos( $order->notes, 'Gift Aid: Yes' ) !== false ) {
-		$gift_aid = __( 'Gift Aid: Yes', 'pmpro-gift-aid' );
+		$gift_aid = esc_html__( 'Gift Aid: Yes', 'pmpro-gift-aid' );
 	}
 
 	// Add the gift aid value to the email body after the order details.
@@ -283,7 +283,7 @@ function pmproga_pmpro_email_filter( $email ) {
 		'/(<p>\s*Order\s+#.*?<\/p>)/s',
 		'$1' . "<p>" . $gift_aid . "</p>",
 		$email->body,
-		-1,
+		1,
 		$replacements
 	);
 
