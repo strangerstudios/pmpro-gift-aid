@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, membership, uk, gift aid
 Requires at least: 5.4
 Tested up to: 7.1
-Stable tag: 0.2.2
+Stable tag: 0.2.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -29,6 +29,9 @@ This plugin requires Paid Memberships Pro.
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-gift-aid/issues
 
 == Changelog ==
+
+= 0.2.3 - 2026-12-07 =
+* BUG FIX: Fixed the Gift Aid line in the admin checkout email always showing "No" on translated sites. Edited email templates that don't include the default order details paragraph now get the Gift Aid line too. #27 (@dparker1005)
 
 = 0.2.2 - 2026-11-19 =
 * ENHANCEMENT: Recurring orders now get the Gift Aid note from the subscription's original order, so renewals show the correct Gift Aid value on invoices and in the Orders CSV export. #25 (@dparker1005)
