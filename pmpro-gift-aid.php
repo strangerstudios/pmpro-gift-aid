@@ -255,8 +255,8 @@ add_filter('pmpro_invoice_bullets_bottom', 'pmproga_pmpro_invoice_bullets_bottom
 function pmproga_pmpro_email_filter( $email ) {
 	global $wpdb;
  	
-	// Return early if this is not an admin confirmation email.
-	if ( strpos( $email->template, 'checkout_paid_admin' ) === false ) {
+	// Return early if this is not an admin confirmation email for a paid checkout (including Pay by Check).
+	if ( strpos( $email->template, 'checkout_paid_admin' ) === false && strpos( $email->template, 'checkout_check_admin' ) === false ) {
 		return $email;
 	}
 
