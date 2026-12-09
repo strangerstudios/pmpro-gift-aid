@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, membership, uk, gift aid
 Requires at least: 5.4
-Tested up to: 7.1
-Stable tag: 0.2.3
+Tested up to: 7.2
+Stable tag: 0.2.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -29,6 +29,10 @@ This plugin requires Paid Memberships Pro.
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-gift-aid/issues
 
 == Changelog ==
+
+= 0.2.4 - 2026-12-09 =
+* BUG FIX: Fixed an issue where the Gift Aid line was not included in the admin checkout email for Pay by Check orders. #28 (@dparker1005)
+* BUG FIX: Fixed the readme installation steps, which referred to Donations settings that this Add On does not have. #29 (@dparker1005)
 
 = 0.2.3 - 2026-12-07 =
 * BUG FIX: Fixed the Gift Aid line in the admin checkout email always showing "No" on translated sites. Edited email templates that don't include the default order details paragraph now get the Gift Aid line too. #27 (@dparker1005)
