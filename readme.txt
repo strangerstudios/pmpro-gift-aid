@@ -20,7 +20,7 @@ This plugin requires Paid Memberships Pro.
 
 1. Upload the `pmpro-gift-aid` directory to the `/wp-content/plugins/` directory of your site.
 1. Activate the plugin through the 'Plugins' menu in WordPress.
-1. Edit the levels you want to add donations to and set the "Donation" settings.
+1. There are no settings. The Gift Aid checkbox shows at checkout for paid levels, and for levels with donations when the Donations Add On is active.
 
 == Frequently Asked Questions ==
 
